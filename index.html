@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Normativa Españoles RP / ER:LC</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body { margin: 0; font-family: Arial, sans-serif; background: #0e0e0e; color: white; }
+header { background: #b30000; padding: 20px; text-align: center; font-size: 28px; font-weight: bold; letter-spacing: 1px; box-shadow: 0 0 15px #ff0000; }
+.subtitulo { text-align: center; margin: 10px 0 20px 0; font-size: 16px; color: #ff6666; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; padding: 20px; }
+.menu button { background: #ff1a1a; border: none; padding: 15px 25px; margin: 10px; color: white; font-size: 18px; cursor: pointer; border-radius: 8px; transition: 0.3s; box-shadow: 0 0 10px #ff0000; }
+.menu button:hover { background: #cc0000; }
+.section { display: none; padding: 20px; }
+.section h2 { color: #ff1a1a; border-bottom: 2px solid #ff1a1a; padding-bottom: 5px; }
+.rule { background: #1a1a1a; border-left: 4px solid #ff1a1a; padding: 12px; margin: 10px 0; border-radius: 5px; }
+#adminPanel { background: #111; padding: 20px; border-top: 2px solid #ff1a1a; margin-top: 25px; }
+input, textarea, select { width: 100%; background: #1a1a1a; border: 1px solid #ff1a1a; color: white; padding: 10px; margin-top: 10px; border-radius: 5px; }
+#adminPanel button { margin-top: 15px; width: 100%; background: #ff1a1a; border: none; padding: 12px; font-size: 18px; color: white; border-radius: 5px; cursor: pointer; }
+</style>
+
+</head>
+<body>
+
+<header>Normativa Españoles RP / ER:LC</header>
+
+<div class="menu">
+    <button onclick="showSection('general')">Normas Generales</button>
+    <button onclick="showSection('criminal')">Normas Criminal</button>
+    <button onclick="showSection('policia')">Normas de Policía</button>
+    <button onclick="showAdminPrompt()">Admin Panel</button>
+</div>
+
+<div id="general" class="section">
+    <div class="subtitulo">Estas son las normas de Españoles RP / ER:LC</div>
+    <h2>💠 Normas Generales 💠</h2>
+    <div class="rule">1. Inmersión de rol – Mantén la personalidad de tu personaje coherente con el mundo y su historia.</div>
+    <div class="rule">2. Valoración de vida – Prioriza la seguridad de tu personaje; no ignores amenazas reales.</div>
+    <div class="rule">3. Uso de armas – Solo portar armas con licencia o en contextos IC justificados.</div>
+    <div class="rule">4. Francotirador – Uso solo a larga distancia (mín. 7–10 coches).</div>
+    <div class="rule">5. Conducción realista – No manejes por banquetas ni a velocidades imposibles.</div>
+    <div class="rule">6. Consumo de ítems IC – Solo efectos realistas; no curarse instantáneamente en combate.</div>
+    <div class="rule">7. Comunicación IC – No usar información OOC para ventaja dentro del rol.</div>
+    <div class="rule">8. Coherencia temporal – Acciones deben tener desarrollo lógico y justificación.</div>
+    <div class="rule">9. Glitches y bugs – No aprovechar fallos del juego para obtener ventaja.</div>
+    <div class="rule">10. Fair Play – Rol justo sin abusar de ventajas externas ni violar normas.</div>
+</div>
+
+<div id="criminal" class="section">
+    <div class="subtitulo">Estas son las normas de Españoles RP / ER:LC</div>
+    <h2>💀 Normas de Criminal 💀</h2>
+    <div class="rule">1. Roles de crimen – Robos, secuestros y ataques requieren preparación IC.</div>
+    <div class="rule">2. Secuestros y rehenes – Mafias: max 7/24h, Civiles: max 2/día. Respetar tiempos y desconexiones.</div>
+    <div class="rule">3. Interacciones físicas – Golpes o forcejeos solo con contexto IC válido.</div>
+    <div class="rule">4. No Deathmatch (DM) – Matar sin motivo IC está prohibido.</div>
+    <div class="rule">5. No Revenge Kill (RK) – No vengarse tras un PK.</div>
+    <div class="rule">6. Consentimiento – Roles que afecten integridad física o psicológica requieren acuerdo previo.</div>
+    <div class="rule">7. Coherencia de acciones – Todo debe ser lógico dentro del rol.</div>
+    <div class="rule">8. Uso de vehículos – No evadir arrestos ni dañar otros jugadores sin lógica.</div>
+    <div class="rule">9. Zonas de peligro – Casa presidencial, zonas de bandas; riesgo IC permitido.</div>
+    <div class="rule">10. Roles de estafas – Planificar robos, secuestros o estafas requiere preparación IC.</div>
+</div>
+
+<div id="policia" class="section">
+    <div class="subtitulo">Estas son las normas de Españoles RP / ER:LC</div>
+    <h2>⚖️ Normas de Policía ⚖️</h2>
+    <div class="rule">1. Arrestos IC – Solo arrestar con justificación dentro del rol.</div>
+    <div class="rule">2. Zonas seguras – Comisaría, hospital, estación de bomberos, prisión (interior).</div>
+    <div class="rule">3. Uso de armas por oficiales – Solo en contextos justificados; evitar exceso de fuerza.</div>
+    <div class="rule">4. Memoria IC (PK/PKT) – Respetar el olvido de eventos tras un PK/PKT.</div>
+    <div class="rule">5. Investigaciones – Realizar seguimiento y pruebas antes de arrestar.</div>
+    <div class="rule">6. No Metagaming (MG) – No usar info OOC para ventaja IC.</div>
+    <div class="rule">7. No Powergaming (PG) – No hacer acciones imposibles en la vida real.</div>
+    <div class="rule">8. Coordinación policial – Oficiales deben trabajar en equipo y respetar rangos.</div>
+    <div class="rule">9. Uso de vehículos – Conducir de manera realista; evitar accidentes absurdos.</div>
+    <div class="rule">10. Intervención en delitos – Solo intervenir si presencia el crimen o tiene justificación.</div>
+</div>
+
+<div id="adminPanel" class="section">
+    <h2>Panel de Administración</h2>
+    <label>Sección:</label>
+    <select id="sectionSelect">
+        <option value="general">Normas Generales</option>
+        <option value="criminal">Normas Criminal</option>
+        <option value="policia">Normas Policía</option>
+    </select>
+
+    <label>Nueva regla:</label>
+    <textarea id="newRule" rows="3" placeholder="Escribe la norma aquí..."></textarea>
+
+    <button onclick="addRule()">Agregar Regla</button>
+    <p style="margin-top:20px;color:#888;font-size:14px">Las normas se guardan automáticamente.</p>
+</div>
+
+<script>
+let rules = JSON.parse(localStorage.getItem("rules_ERLC")) || {general:[], criminal:[], policia:[]};
+function saveRules(){localStorage.setItem("rules_ERLC", JSON.stringify(rules));}
+function showSection(id){document.querySelectorAll(".section").forEach(s=>s.style.display="none");document.getElementById(id).style.display="block";}
+function showAdminPrompt(){let pass=prompt("Ingrese la contraseña del Admin Panel:");if(pass==="pollogod"){showSection("adminPanel");}else{alert("Contraseña incorrecta");}}
+function addRule(){const section=document.getElementById("sectionSelect").value;const text=document.getElementById("newRule").value;if(text.trim()==="")return;rules[section].push(text);saveRules();document.getElementById("newRule").value="";alert("Regla añadida.");}
+</script>
+
+</body>
+</html>
